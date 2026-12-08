@@ -4,6 +4,8 @@
 
 ![CompTIA Security+ Certified](https://img.shields.io/badge/CompTIA%20Security%2B-Certified%20%C2%B7%20December%202026-C00000)
 
+[![My Resume](https://img.shields.io/badge/Resume-My%20Resume-0A66C2)](https://resume.rbroadie.ca/)
+
 I spent 11+ years in industrial shutdowns, maintenance, and new construction. Now I'm pivoting into cybersecurity with hands-on infrastructure and security engineering.
 
 ---
@@ -101,6 +103,8 @@ Stack automated: Sonarr, Radarr, Prowlarr, Bazarr, SABnzbd, Jellyfin, Jellyseerr
 - 📧 rey4one6@icloud.com
 
 - 🐙 [github.com/rey4one6](https://github.com/rey4one6)
+
+- 📄 [resume.rbroadie.ca](https://resume.rbroadie.ca/)
 
 ---
 
