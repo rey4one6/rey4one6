@@ -82,7 +82,7 @@ Stack automated: Sonarr, Radarr, Prowlarr, Bazarr, SABnzbd, Jellyfin, Jellyseerr
 - Zero-trust networking (WireGuard/Tailscale)
 - Container security hardening
 - Supply-chain risk mitigation
-- Security+ (in progress)
+- Security+ (certified, December 2026)
 
 ---
 
