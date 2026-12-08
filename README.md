@@ -46,6 +46,7 @@ I spent 11+ years in industrial shutdowns, maintenance, and new construction. No
 ![Fedora](https://img.shields.io/badge/-Fedora%20CoreOS-51A2DA?logo=fedora&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/-Ubuntu-E95420?logo=ubuntu&logoColor=white)
 ![Arch](https://img.shields.io/badge/-Arch%20Linux-1793D1?logo=archlinux&logoColor=white)
+![Alpine](https://img.shields.io/badge/-Alpine%20Linux-0D597F?logo=alpinelinux&logoColor=white)
 ![NixOS](https://img.shields.io/badge/-NixOS-5277C3?logo=nixos&logoColor=white)
 ![Podman](https://img.shields.io/badge/-Podman-892CA0?logo=podman&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
