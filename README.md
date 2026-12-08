@@ -1,6 +1,8 @@
 ## 👋🏾 Hey, I'm rey... 
 
-### 🔧 Journeyman Pipefitter | Welder | 3rd-Year Plumber → Aspiring Cybersecurity Professional
+### 🔧 Journeyman Pipefitter | Welder | 3rd-Year Plumber → Cybersecurity Professional · CompTIA Security+ Certified
+
+![CompTIA Security+ Certified](https://img.shields.io/badge/CompTIA%20Security%2B-Certified%20%C2%B7%20December%202026-C00000)
 
 I spent 11+ years in industrial shutdowns, maintenance, and new construction. Now I'm pivoting into cybersecurity with hands-on infrastructure and security engineering.
 
@@ -29,7 +31,7 @@ I spent 11+ years in industrial shutdowns, maintenance, and new construction. No
 - Smart media cleanup with Maintainerr (watched → delete, favorites/collections → keep)
 - GPU passthrough evaluation (AMD 4600G APU) — documented limitations for iGPU virtualization
 
-  ## 🏗️ Homelab Journey
+## 🏗️ Homelab Journey
 
 | Stage | Stack | What I Learned |
 |-------|-------|----------------|
@@ -41,18 +43,8 @@ I spent 11+ years in industrial shutdowns, maintenance, and new construction. No
 
 ## 🛠 Tech Stack
 
-![Fedora](https://img.shields.io/badge/-Fedora%20CoreOS-51A2DA?logo=fedora&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/-Ubuntu-E95420?logo=ubuntu&logoColor=white)
-![Arch](https://img.shields.io/badge/-Arch%20Linux-1793D1?logo=archlinux&logoColor=white)
-![NixOS](https://img.shields.io/badge/-NixOS-5277C3?logo=nixos&logoColor=white)
-![Podman](https://img.shields.io/badge/-Podman-892CA0?logo=podman&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
-![Proxmox](https://img.shields.io/badge/-Proxmox-E57000?logo=proxmox&logoColor=white)
-![Tailscale](https://img.shields.io/badge/-Tailscale-242424?logo=tailscale&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)
-![Jellyfin](https://img.shields.io/badge/-Jellyfin-00A4DC?logo=jellyfin&logoColor=white)
-![Ansible](https://img.shields.io/badge/-Ansible-EE0000?logo=ansible&logoColor=white)
+[![Tech Stack](https://skillicons.dev/icons?i=ubuntu,linux,bash,docker,kubernetes,ansible,git,github,go,ts,py,cloudflare,prometheus,grafana&perline=7)](https://skillicons.dev)
+
 ---
 
 ## 🤖 Infrastructure as Code
@@ -83,6 +75,7 @@ Stack automated: Sonarr, Radarr, Prowlarr, Bazarr, SABnzbd, Jellyfin, Jellyseerr
 - Container security hardening
 - Supply-chain risk mitigation
 - Security+ (certified, December 2026)
+- CCNA (up next)
 
 ---
 
