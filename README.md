@@ -6,7 +6,7 @@
 
 [![My Resume](https://img.shields.io/badge/Resume-My%20Resume-0A66C2)](https://resume.rbroadie.ca/)
 
-I spent 11+ years in industrial shutdowns, maintenance, and new construction. Now I'm pivoting into cybersecurity with hands-on infrastructure and security engineering.
+I spent 12+ years in industrial shutdowns, maintenance, and new construction. Now I'm pivoting into cybersecurity with hands-on infrastructure and security engineering.
 
 ---
 
